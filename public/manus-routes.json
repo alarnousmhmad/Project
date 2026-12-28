@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {"path":"/","title":"اليوم"},
+    {"path":"/reader","title":"القارئ"},
+    {"path":"/circle","title":"الرفقة"},
+    {"path":"/adhkar","title":"الأذكار"},
+    {"path":"/settings","title":"الإعدادات"}
+  ]
+}
