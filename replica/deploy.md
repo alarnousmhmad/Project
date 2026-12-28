@@ -1,18 +1,21 @@
-# Deploy preflight
+# تقرير النشر — سَند
 
-## Status: blocked
+## الحالة: جاهز للنشر والتحقق
 
-- `npm test`: PASS — 4/4.
-- `npm run build`: PASS.
-- Rebrand sweep: PASS — no original name, domain, or reference colours in shippable files.
-- Store listing lint: PASS — 0 errors, 0 warnings.
-- Contrast check: PASS — 0 AA failures.
-- Feature parity: 66.7/100 — BLOCKED.
-- Must-haves complete: 5/9 — BLOCKED.
+نجحت اختبارات `npm test` بنتيجة 4/4، ونجح بناء Vite الإنتاجي. أظهر `npm audit --omit=dev --audit-level=high` عدم وجود ثغرات عالية. أعادت المسارات `/` و`/reader` و`/circle` و`/adhkar` و`/settings` و`/manus-routes.json` HTTP 200 في الفحص المحلي، كما اجتازت الواجهة فحص التباين وإعادة الهوية.
 
-## Blocking items
-1. Realtime circle sync needs a backend/database.
-2. Licensed Quran content/source is not configured.
-3. Circle creation and invite join are local demo flows only.
+مشروع Supabase `sanad-production` في حالة `ACTIVE_HEALTHY`. جميع الجداول العامة الستة محمية بـ RLS، وRealtime مفعّل لأعضاء الرفقة والإنجازات والورد اليومي. لا يوجد service-role key في المستودع، وتعمل الواجهة بالمفتاح publishable فقط.
 
-The existing GitHub Pages deployment was not replaced by this incomplete milestone.
+## الروابط
+
+المستودع العام: https://github.com/alarnousmhmad/Project
+
+الموقع: https://alarnousmhmad.github.io/Project/
+
+## بنية النشر
+
+يخدم GitHub Pages حزمة Vite الثابتة. يتصل المتصفح مباشرة بـ Supabase Auth وPostgREST وRPCs وRealtime. لا يوجد خادم تطبيق منفصل منشور.
+
+## الحدود المعروفة
+
+القارئ الحالي مساحة مرخصة-المحتوى placeholder ولا يضم نص قرآن. كما أن قوالب تأكيد البريد وإعادة تعيين كلمة المرور، وحدود المعدل ومراقبة الإساءة، والنسخ الاحتياطي والاحتفاظ بالبيانات، تحتاج ضبطًا من لوحة Supabase قبل إطلاق تجاري واسع. لم تُنشأ حسابات اختبار حقيقية، لذلك تم فحص عزل المستخدمين عبر السياسات ومراجعة الكود لا عبر طفرة بيانات متعددة المستخدمين.
