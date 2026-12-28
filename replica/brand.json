@@ -1,0 +1,7 @@
+{
+  "name": "سَند",
+  "avoid": ["رفقة القران", "رفقة القرآن", "rifqa.online", "rifqa"],
+  "domains": ["rifqa.online"],
+  "colors": ["#0d4c3f", "#f8f1e5", "#e8c96d", "#123f35"],
+  "signature": "#4b3f72"
+}

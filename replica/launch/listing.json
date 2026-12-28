@@ -1,0 +1,21 @@
+{
+  "avoid": [
+    "رفقة القران",
+    "رفقة القرآن",
+    "rifqa.online",
+    "rifqa"
+  ],
+  "app_store": {
+    "name": "Sanad: Daily Reading",
+    "subtitle": "A daily portion together",
+    "promotional_text": "Read a little together, every day.",
+    "description": "Sanad is a calm demo for sharing a daily reading portion with a small circle.\n\nChoose a portion, read page by page, mark your progress, and keep a gentle local reminder.\n\nWhat you get:\n- A shared daily reading rhythm\n- A seven-person circle view\n- A demo reader and progress state\n- Arabic and English modes\n\nThis build uses local data and does not connect to an account or network.",
+    "keywords": "quran,circle,reminder,reflection,habit,arabic",
+    "whats_new": "A calmer home screen and improved circle view."
+  },
+  "google_play": {
+    "title": "Sanad: Daily Reading",
+    "short_description": "A calm daily reading portion for a small circle.",
+    "full_description": "Sanad helps a small group keep a steady daily reading rhythm. Choose a portion, read page by page, mark your progress, and use a local reminder and simple counter. This demo uses local data and does not connect to an account or network."
+  }
+}
