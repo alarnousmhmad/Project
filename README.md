@@ -23,6 +23,16 @@ npm run build
 npm test
 ```
 
+## تطبيق Android وAPK
+
+يحتوي المشروع على غلاف Android مبني بـ Capacitor ويحافظ على نفس واجهة الويب وSupabase. لبناء نسخة debug:
+
+```bash
+npm run android:apk
+```
+
+التفاصيل موجودة في [ANDROID.md](ANDROID.md)، والنسخة التجريبية الناتجة موجودة في `artifacts/sanad-debug.apk`.
+
 ## البيئة والحسابات
 
 يوجد `.env.example` بمتغيري `VITE_SUPABASE_URL` و`VITE_SUPABASE_PUBLISHABLE_KEY`. المفتاح publishable آمن للمتصفح، ولا تضع service-role key في المشروع. عند عدم تمرير المتغيرات يستخدم البناء إعداد المشروع العام المضمّن للواجهة.
@@ -43,4 +53,4 @@ npm test
 
 ## التحقق
 
-اختبارات Node: 4/4 ناجحة. تم كذلك فحص بناء Vite، جميع المسارات المحلية، `manus-routes.json`، `npm audit --omit=dev --audit-level=high`، تباين الألوان، وفحص Supabase للجداول وRLS وRealtime.
+اختبارات Node: 4/4 ناجحة. تم كذلك فحص بناء Vite، بناء APK debug، جميع المسارات المحلية، `manus-routes.json`، `npm audit --omit=dev --audit-level=high`، تباين الألوان، وفحص Supabase للجداول وRLS وRealtime.
